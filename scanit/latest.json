@@ -1,0 +1,10 @@
+{
+  "version": "0.1.5",
+  "build": 14,
+  "downloadURL": "https://github.com/jonathansnow/appit-releases/releases/download/scanit-v0.1.5/Scanit-0.1.5.zip",
+  "ed25519Signature": "4VeGZ6GOCwuFc7VPZ/428898DPEJyCyNSirwYNUlvkzd6zHGRvupcsFkfG5Pwg92lqzexyyEoydechHixJheBw==",
+  "sha256": "2edbc1f926923a4767438a20aeb4a530914431d54f0e1b579aba0c9b4be00f10",
+  "minMacOS": "26.0",
+  "notes": "Migrated Scanit's release downloads and update feed to the unified `appit-releases` channel.",
+  "changelog": "- Migrated Scanit's release downloads and update feed to the unified `appit-releases` channel.\n- Shared updater, changelog parser, and UI helpers via `AppitKit`."
+}
